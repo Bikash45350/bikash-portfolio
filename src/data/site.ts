@@ -34,7 +34,7 @@ export const siteConfig: SiteConfig = {
     },
     {
       label: "Email",
-      href: "mailto:methebikash@gmail.com",
+      href: "https://mail.google.com/mail/?view=cm&fs=1&to=methebikash@gmail.com",
       icon: Mail,
     },
   ],
