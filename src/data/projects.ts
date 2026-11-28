@@ -1,9 +1,26 @@
 // src/data/projects.ts
-// Two projects the course produces: a full-stack booking app and this portfolio
-// itself. Add more as you build them.
+// Projects appear on the portfolio in the order listed here.
 import type { ProjectItem } from "@/types"
 
 export const projects: ProjectItem[] = [
+  {
+    title: "TRUCK-CARGO",
+    role: "Full-stack Developer",
+    description:
+      "A freight booking marketplace for JET Logistics. Shippers can post loads or request a truck, and transporters can list available trucks or make offers. Both can track bookings from confirmation to delivery.",
+    image: "/images/projects/truck-cargo.webp",
+    tech: ["Next.js", "TypeScript", "Express", "MongoDB"],
+    featured: true,
+  },
+  {
+    title: "Study Room Booking",
+    role: "Full-stack Developer",
+    description:
+      "StudySpace lets students find and reserve campus study rooms by the hour. It prevents overlapping reservations and gives administrators a dashboard to manage rooms and bookings.",
+    image: "/images/projects/study-room-booking.png",
+    tech: ["React", "TypeScript", "Express", "MongoDB", "Tailwind CSS"],
+    featured: true,
+  },
   {
     title: "BookMyRoom",
     role: "Full-stack Developer",

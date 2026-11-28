@@ -1,6 +1,5 @@
 // src/components/sections/Projects.tsx
-// Project cards. Two projects for now (BookMyRoom + this portfolio); the
-// grid stays two columns on large screens because more cards can slot in.
+// Each entry in the projects list becomes a card in this grid.
 import { ArrowUpRight, Code2 } from "lucide-react"
 import { Badge } from "@/components/ui/badge"
 import { buttonVariants } from "@/components/ui/button"
